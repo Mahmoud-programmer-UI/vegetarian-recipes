@@ -1,0 +1,414 @@
+:root{
+    --main-color: orange;
+    --secondry-color:white;
+    --hover-color: rgb(170, 131, 58);
+    --main-number:15px;
+    --footer-font:14px;
+}
+*{
+    padding: 0 ;
+    margin:0 ;
+    box-sizing: border-box ;
+    border: 0;
+    outline: 0;
+}
+body{
+    font-family: sans-serif;
+}
+header{
+    background-color: var(--secondry-color);
+    padding: var(--main-number) 45px;
+    position: sticky;
+    top: 0;
+    /* height:calc(150px + 20px); */
+}
+header img{
+    width: 150px;
+}
+header nav{
+    align-items: flex-end;
+}
+header nav div{
+    margin-bottom: 25px;
+}
+header nav div button{
+    padding: 7px 50px;
+    border-radius: var(--main-number);
+    color: var(--secondry-color);
+    background-color: var(--main-color);
+    text-transform: uppercase;
+    letter-spacing: 2.5px;
+    font-size: 16px;
+    margin-right: 7px;
+}
+header nav ul li{
+    list-style: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    padding-left: 20px;
+    color: rgba(34, 34, 187, 0.795);
+}
+nav .spans-list{
+    display: none;
+    flex-wrap: wrap;
+    width: 30px;
+}
+nav .spans-list span{
+    width: 100%;
+    height: 2px;
+    margin-bottom: 7px;
+    background-color: black;
+}
+.social-media-icons{
+    padding: 35px 12px;
+    background-color: rgb(255, 255, 255);
+    height: fit-content;
+    position: fixed;
+    top: 23%;
+    right: 0;
+}
+.social-media-icons i:not(:first-child){
+    margin-top: 50px;
+}
+section{
+    background-color: #f0f0f0;
+    padding: 10px 95px;
+}
+.vegetarian-recipes{
+    margin: 25px 0;
+}
+.vegetarian-recipes-introduce p{
+    font-size: 12px;
+    padding-right: 4px;
+}
+.vegetarian-recipes-introduce p:nth-child(1){
+    color: var(--main-color);
+}
+.vegetarian-type{
+    color: var(--main-color);
+    font-size: 30px;
+    margin-top: 25px;
+}
+.main-dish-content div p{
+    width: 90%;
+    margin-bottom: var(--main-number);
+}
+.main-dish-content img{
+    height: 220px;
+    background-color: black;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+.yoga-tea{
+    background-color: var(--secondry-color);
+    border-radius: var(--main-number);
+    margin-bottom: 80px;
+}
+.yoga-tea img{
+    border-radius: 0px var(--main-number) var(--main-number) 0px;
+    height: 260px;
+}
+.yoga-tea div{
+    padding: 25px 0 0 25px;
+}
+.yoga-tea div p:nth-child(1){
+    font-size: 22px;
+}
+.yoga-tea div h2{
+    font-size: 30px;
+    color: var(--main-color);
+    margin: 2px 0 var(--main-number) 0px;
+}
+.yoga-tea div p:nth-child(3){
+    width: 90%;
+}
+.yoga-tea div p:nth-child(4){
+    margin-top: var(--main-number);
+    color: var(--main-color);
+}
+.most-artaicales-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+    grid-template-rows: 500px;
+    gap: 35px;
+    margin-top: var(--main-number);
+}
+.most-artaicales-content div{
+    background-color: var(--secondry-color);
+    border-radius: 15px;
+}
+.most-artaicales-content div img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius:  var(--main-number) var(--main-number) 0px 0px;
+}
+.most-artaicales-content div div{
+    padding:0 25px;
+}
+.vegetarian-recipes-page1 h3,
+.vegetarian-recipes-page2 h3,
+.vegetarian-recipes-page3 h3,
+.vegetarian-recipes-page4 h3,
+.vegetarian-recipes-page5 h3{
+    margin:25px 0 20px;
+    font-size: 35px;
+}
+.most-artaicales-content div div p:nth-child(3){
+    color: var(--main-color);
+    margin-top: var(--main-number);
+}
+.recent-recipes h3{
+    font-size: 25px;
+    margin: 50px 0 15px 0;
+}
+.recipe-container{
+    width: 80%;
+    height: 100%;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+.recipe-container img{
+    height: 100%;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 15px 0 0 15px;
+}
+.recipe-container .recipe-content {
+    padding: 35px 20px ;
+}
+.recipe-container .recipe-content h4{
+    color: var(--main-color);
+    width: 80%;
+    font-size: 25px;
+    cursor: pointer;
+}
+.recipe-container .recipe-content p:nth-child(2){
+    color: var(--main-color);
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+.recipe-container .recipe-content p:nth-child(2) span{
+    color: black;
+}
+.recipe-container .recipe-content p:nth-child(3){
+    margin: 20px 0;
+    width: 90%;
+}
+.recipe-container .recipe-content p:nth-child(4){
+    color: var(--main-color);
+}
+.recipes-pages-transform button{
+    width: 40px;
+    height: 40px;
+    color: var(--main-color);
+    background-color:  var(--secondry-color);
+    border-radius: 100%;
+    margin-left: 15px;
+    font-size: 18px;
+    border: 1px solid ;
+}
+.recipes-pages-transform button:first-child,
+.recipes-pages-transform button:last-child{
+    font-size: xx-large;
+}
+
+footer{
+    padding: 10px 95px;
+    background-color: #4d68b0;
+}
+footer img{
+    width: 200px;
+    margin-top: 80px;
+}
+.footer-content-container{
+    gap: 130px;
+    margin-top: 40px;
+}
+.footer-content-container div h4{
+    color: var(--secondry-color);
+    font-size: 22px;
+    margin: 20px 0;
+
+}
+.footer-content-container div li{
+    list-style: none;
+    color: var(--secondry-color);
+    cursor: pointer;
+    margin-bottom:  var(--main-number);
+}
+.instructions{
+    padding-left: 10px;
+    margin-top: 20px;
+}
+.instructions p{
+    color: var(--secondry-color);
+    font-size: var(--footer-font);
+}
+.instructions p:nth-child(1){
+    line-height: 1.4;
+    width: 65%;
+    margin-bottom: 20px;
+}
+
+.copyright{
+    margin-top: 30px;
+    position: relative;
+    color: var(--secondry-color);
+    font-size: var(--footer-font);
+    margin-bottom: 50px;
+}
+.copyright p:nth-child(2){
+    position: absolute;
+    right: -450px;
+}
+.protection{
+    color: var(--secondry-color);
+    font-size: 12px;
+}
+.protection span:last-child{
+    font-weight: bold;
+    display: inline-block;
+}
+/* effects */
+header nav div button:hover{
+    filter: brightness(90%);
+}
+header nav ul li:hover,
+.vegetarian-recipes-introduce p:nth-child(1):hover,
+.yoga-tea div h2:hover,
+.yoga-tea div p:nth-child(4):hover,
+.most-artaicales-content div h3:hover,
+.most-artaicales-content div div p:nth-child(3):hover{
+    color:var(--hover-color);
+}
+.recipe-container:hover,
+.yoga-tea:hover,
+.most-artaicales-content .most-artaicales-content-container:hover{
+    box-shadow: 2px 3px var(--main-number) rgba(114, 111, 111, 0.486);
+}
+.protection span:not(:last-child):hover,
+.instructions p:nth-child(2):hover,
+.footer-content-container div li:hover{
+    text-decoration: underline;
+}
+.recipes-pages-transform button:hover{
+    background-color: var(--main-color);
+    color: var(--secondry-color);
+}
+
+/* usable codes */
+.f-direction-column{
+    flex-direction: column;
+}
+.cursor{
+    cursor: pointer;
+}
+.flex{
+    display: flex;
+}
+.align-items-center{
+    align-items: center;
+}
+.justify-content-center{
+    justify-content: center;
+}
+.justify-content-around{
+    justify-content: space-evenly;
+}
+p{
+    line-height: 1.7;
+}
+.hide{
+    display: none;
+}
+.not-active{
+    background-color:var(--secondry-color)  !important;
+    color: var(--main-color) !important;
+}
+.active{
+    background-color: var(--main-color) !important;
+    color: var(--secondry-color) !important;
+}
+@media (max-width:767px) {
+    header{
+        padding: 5px;
+    }
+    section{
+        padding: 25px;
+    }
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        width: 100vw;
+        position: absolute;
+        top: -180px;
+        z-index: -1;
+        background-color: white;
+        transition: all 0.5s;
+        /* display: none !important; */
+    }
+    nav .spans-list{
+        display: flex;
+    }
+    .social-media-icons{
+        display: none;
+    }
+    .main-dish-content ,
+    .yoga-tea,
+    .copyright,
+    .footer-content-container,
+    .recipe-container{
+        flex-direction: column;
+    }
+    .vegetarian-recipes-page1 h3,
+    .vegetarian-recipes-page2 h3,
+    .vegetarian-recipes-page3 h3,
+    .vegetarian-recipes-page4 h3,
+    .vegetarian-recipes-page5 h3{
+        font-size: x-large;
+    }
+    .recipe-container img{
+        width: 100%;
+        border-radius: 15px 15px 0px 0px;
+    }
+    .most-artaicales-content{
+        grid-template-rows: 0px;
+    }
+    .most-artaicales-content-container{
+        height: fit-content;
+    }
+    .footer-content-container{
+        gap: 0;
+    }
+    .copyright{
+        align-items: center;
+        width: 100%;
+    }
+    .yoga-tea img{
+        border-radius:0 0px 15px 15px;
+        margin-top: 15px;
+    }
+    footer {
+        padding: 10px 15px;
+        align-items: flex-start !important;
+    }
+    footer img{
+        display: block;
+        margin: 0 auto;
+    }
+    .instructions p{
+        width: 100% !important;
+    }
+    .copyright p:nth-child(2){
+        position: relative;
+        right: 0;
+    }
+    .protection {
+        text-align: center;
+    }
+}
